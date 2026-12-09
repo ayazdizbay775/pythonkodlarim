@@ -1,4 +1,4 @@
-# pythonkodlarim**Proje Yazarı:** Ayaz DİZBAY
+# **Proje Yazarı:** Ayaz DİZBAY
 
 # Kod-Asistan v0.1
 
